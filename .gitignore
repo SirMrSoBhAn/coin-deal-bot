@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+coin_deal_data.json
+.env
